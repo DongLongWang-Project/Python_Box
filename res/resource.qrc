@@ -1,0 +1,29 @@
+<RCC>
+  <qresource prefix="logo">
+    <file>icon/cancel.png</file>
+    <file>icon/check.png</file>
+    <file>icon/close.png</file>
+    <file>icon/down.png</file>
+    <file>icon/left.png</file>
+    <file>icon/png.png</file>
+    <file>icon/radio_button_checked.png</file>
+    <file>icon/refresh.png</file>
+    <file>icon/right.png</file>
+    <file>icon/toggle_off.png</file>
+    <file>icon/toggle_on.png</file>
+    <file>icon/up.png</file>
+    <file>logo/tool_box.jpg</file>
+  </qresource>
+  <qresource prefix="icon">
+    <file>icon/left.png</file>
+    <file>icon/right.png</file>
+    <file>icon/cancel.png</file>
+    <file>icon/check.png</file>
+    <file>icon/close.png</file>
+    <file>icon/png.png</file>
+    <file>icon/radio_button_checked.png</file>
+    <file>icon/refresh.png</file>
+    <file>icon/toggle_off.png</file>
+    <file>icon/toggle_on.png</file>
+  </qresource>
+</RCC>
